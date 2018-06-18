@@ -1,0 +1,2 @@
+Welcome to the xdu-cloudcourse-notes wiki!
+![gakki](https://www.baidu.com/link?url=jLLD9qxevWHPMCqibhVAckbi2FuHauFKKFlU-14w7Y15KNSIeDiGm0bitZFHgAm56iQajhXuomtK215zclsRpF8wXkSlFqc9Gtma_80lHqaFkFLgFFvjuOF642vVp3eI&wd=&eqid=949c8b8c00016c06000000035b27bf8b)
